@@ -1,0 +1,15 @@
+{
+  "_id": {
+    "$oid": "674c12bd930ad9e081230002"
+  },
+  "title": "Interstellar",
+  "type": "movie",
+  "releaseYear": 2014,
+  "genres": [
+    "Sci-Fi",
+    "Drama"
+  ],
+  "durationSec": 10140,
+  "ratingAvg": 5.0,
+  "ratingCount": 1
+}

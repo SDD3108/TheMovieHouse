@@ -1,0 +1,22 @@
+{
+  "_id": {
+    "$oid": "674c12bd930ad9e081230001"
+  },
+  "name": "Amina Omarova",
+  "email": "amina@example.com",
+  "settings": {
+    "language": "en",
+    "autoplay": true
+  },
+  "recentWatches": [
+    {
+      "titleId": {
+        "$oid": "674c12bd930ad9e081230002"
+      },
+      "positionSec": 3840,
+      "watchedAt": {
+        "$date": "2026-12-24T16:30:00.000Z"
+      }
+    }
+  ]
+}

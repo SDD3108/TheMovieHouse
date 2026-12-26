@@ -1,0 +1,17 @@
+{
+  "_id": {
+    "$oid": "674c12bd930ad9e081230003"
+  },
+  "userId": {
+    "$oid": "674c12bd930ad9e081230001"
+  },
+  "plan": "standard",
+  "priceKzt": 2990,
+  "status": "active",
+  "startsAt": {
+    "$date": "2026-12-01T00:00:00.000Z"
+  },
+  "endsAt": {
+    "$date": "2027-01-01T00:00:00.000Z"
+  }
+}

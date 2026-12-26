@@ -1,0 +1,16 @@
+{
+  "_id": {
+    "$oid": "674c12bd930ad9e081230004"
+  },
+  "userId": {
+    "$oid": "674c12bd930ad9e081230001"
+  },
+  "titleId": {
+    "$oid": "674c12bd930ad9e081230002"
+  },
+  "positionSec": 3840,
+  "watchedAt": {
+    "$date": "2026-12-24T16:30:00.000Z"
+  },
+  "completed": false
+}
